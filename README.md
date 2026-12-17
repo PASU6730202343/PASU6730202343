@@ -56,24 +56,6 @@
 | :--- |
 | • **Passion for Coding:** สนุกกับการเขียนโค้ดและพัฒนาสิ่งใหม่ ๆ<br>• **Problem Solving:** วิเคราะห์ปัญหาและหาแนวทางแก้ไขอย่างเป็นระบบ<br>• **Fast Learner & Growth Mindset:** เปิดรับเทคโนโลยีและคำแนะนำเพื่อนำไปปรับใช้ในการทำงานจริง<br>• **Teamwork & Responsibility:** มีความรับผิดชอบ ปรับตัวและทำงานร่วมกับทีมได้ดี |
 
----
-
-## 📊 GitHub Analytics (Cosmic Theme)
-
-> PASU379051
-
-<div align="center">
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=PASU379051&show_icons=true&bg_color=0b1021&title_color=38bdf8&text_color=e2e8f0&icon_color=a78bfa&border_color=312e81" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PASU379051&layout=compact&bg_color=0b1021&title_color=38bdf8&text_color=e2e8f0&border_color=312e81" height="165" alt="Top Languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PASU379051&background=0b1021&ring=38bdf8&fire=c084fc&currStreakLabel=e2e8f0&sideLabels=94a3b8&currStreakNum=ffffff&sideNums=e2e8f0&border=312e81" height="165" alt="GitHub Streak" />
-
-</div>
 
 ---
 
