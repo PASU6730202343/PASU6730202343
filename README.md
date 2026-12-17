@@ -63,6 +63,6 @@
 
 | 🌐 Channels |
 | :--- |
-| • **GitHub:** `https://github.com/<your-username>`<br>• **Email:** `<your-email@example.com>` |
+| • **GitHub:** `https://github.com/PASU379051`<br>• **Email:** `pasu.pe@ku.th` |
 ```[cite: 1, 2, 3, 4, 5, 6, 7, 9, 11, 12, 13, 14, 15]
 
