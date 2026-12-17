@@ -1,6 +1,6 @@
 <<div align="center">
 
-# 🌌 PASU PHOEYRUTHAI
+# 🌌 PASU PERYRUTHAI
 ### 🚀 3rd-Year Digital Science & Technology @ Kasetsart University (Sriracha Campus)
 
 [![GPA](https://img.shields.io/badge/ORBIT%20GPA-3.46-38bdf8?style=for-the-badge)](#about-me)
